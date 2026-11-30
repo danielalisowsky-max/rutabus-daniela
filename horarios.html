@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>RutaBus - Horarios</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background-color: #f4f6f9; color: #333; }
+        header { background-color: #1b2a4a; color: white; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; border-bottom: 4px solid #f38221; }
+        header h1 { margin: 0; font-size: 24px; }
+        header h1 span { color: #f38221; }
+        nav a { color: white; text-decoration: none; margin-left: 20px; font-weight: bold; }
+        main { padding: 30px; max-width: 900px; margin: auto; }
+        .form-row { display: flex; gap: 20px; margin: 20px 0; }
+        .form-group { flex: 1; }
+        select { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; margin-top: 5px; }
+        button { background-color: #f38221; color: white; border: none; padding: 10px 20px; border-radius: 4px; font-weight: bold; cursor: pointer; }
+        .resultado { background: white; padding: 15px; border-left: 4px solid #f38221; margin-top: 20px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        footer { background-color: #1b2a4a; color: #ccc; text-align: center; padding: 15px; margin-top: 40px; font-size: 13px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Ruta<span>Bus</span></h1>
+        <nav>
+            <a href="index.html">Rutas</a>
+            <a href="horarios.html">Horarios</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Consulta tu horario</h2>
+        <p>Elige la ruta y el día que necesitas.</p>
+        <div class="form-row">
+            <div class="form-group">
+                <label><strong>Ruta</strong></label>
+                <select>
+                    <option>Ruta 1 – Campus a Centro</option>
+                    <option>Ruta 2 – Campus a Terminal</option>
+                    <option>Ruta 3 – Campus a Mercado</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label><strong>Día</strong></label>
+                <select>
+                    <option>Lunes</option>
+                    <option>Martes</option>
+                    <option>Miércoles</option>
+                    <option>Jueves</option>
+                    <option>Viernes</option>
+                    <option>Sábado</option>
+                </select>
+            </div>
+        </div>
+        <button type="button">Ver horario</button>
+        <div class="resultado">
+            <strong>Ruta 1 · Campus – Centro</strong><br>
+            Sale a las 06:30 y llega a las 07:15.
+        </div>
+    </main>
+    <footer>RutaBus - Prototipo del taller de Control de versiones</footer>
+</body>
+</html>
