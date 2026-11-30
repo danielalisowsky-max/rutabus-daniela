@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>RutaBus - Rutas</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background-color: #f4f6f9; color: #333; }
+        header { background-color: #1b2a4a; color: white; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; border-bottom: 4px solid #f38221; }
+        header h1 { margin: 0; font-size: 24px; }
+        header h1 span { color: #f38221; }
+        nav a { color: white; text-decoration: none; margin-left: 20px; font-weight: bold; }
+        main { padding: 30px; max-width: 900px; margin: auto; }
+        table { width: 100%; border-collapse: collapse; background: white; margin-top: 20px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        th { background-color: #1b2a4a; color: white; padding: 12px; text-align: left; }
+        td { padding: 12px; border-bottom: 1px solid #ddd; }
+        .ruta-nombre { color: #f38221; font-weight: bold; }
+        footer { background-color: #1b2a4a; color: #ccc; text-align: center; padding: 15px; margin-top: 40px; font-size: 13px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Ruta<span>Bus</span></h1>
+        <nav>
+            <a href="index.html">Rutas</a>
+            <a href="horarios.html">Horarios</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Horarios de los buses de la universidad</h2>
+        <p>Consulta la hora de salida y de llegada de cada ruta.</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Ruta</th>
+                    <th>Recorrido</th>
+                    <th>Sale</th>
+                    <th>Llega</th>
+                    <th>Días</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="ruta-nombre">Ruta 1</td>
+                    <td>Campus – Centro</td>
+                    <td>06:30</td>
+                    <td>07:15</td>
+                    <td>Lunes a viernes</td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+    <footer>RutaBus - Prototipo del taller de Control de versiones</footer>
+</body>
+</html>
